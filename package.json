@@ -1,0 +1,76 @@
+{
+  "name": "better-auth-audit-trail",
+  "version": "0.1.0",
+  "description": "Tamper-evident audit trail plugin for Better Auth with SHA-256/HMAC hash chaining, automatic PII & secret redaction, RBAC endpoints, CSV formula-safe export, and pluggable SIEM sinks.",
+  "license": "MIT",
+  "author": "Trinh Van Duc <contact@kitlocal.dev>",
+  "homepage": "https://github.com/duc99nd/better-auth-audit-trail",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/duc99nd/better-auth-audit-trail.git"
+  },
+  "bugs": {
+    "url": "https://github.com/duc99nd/better-auth-audit-trail/issues"
+  },
+  "keywords": [
+    "better-auth",
+    "better-auth-plugin",
+    "audit-log",
+    "audit-trail",
+    "security",
+    "hash-chain",
+    "tamper-evident",
+    "pii-redaction",
+    "soc2",
+    "typescript"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./client": {
+      "types": "./dist/client.d.ts",
+      "import": "./dist/client.js"
+    }
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --max-warnings 0",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "prepublishOnly": "npm run lint && npm run typecheck && npm run test && npm run build"
+  },
+  "peerDependencies": {
+    "better-auth": ">=1.7.0",
+    "zod": "^3.25.0 || ^4.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.37.0",
+    "@types/node": "^22.18.10",
+    "@vitest/coverage-v8": "^3.2.4",
+    "better-auth": "^1.7.31",
+    "eslint": "^9.37.0",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.46.0",
+    "vitest": "^3.2.4",
+    "zod": "^4.1.12"
+  }
+}
