@@ -1,6 +1,7 @@
 # better-auth-audit-trail
 
 [![CI](https://github.com/duc99nd/better-auth-audit-trail/actions/workflows/ci.yml/badge.svg)](https://github.com/duc99nd/better-auth-audit-trail/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/better-auth-audit-trail.svg)](https://www.npmjs.com/package/better-auth-audit-trail)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Sponsor](https://img.shields.io/github/sponsors/duc99nd?label=Sponsor&logo=githubsponsors&color=ea4aaa)](https://github.com/sponsors/duc99nd)
 
