@@ -7,6 +7,10 @@
 
 **Audit trail plugin for [Better Auth](https://better-auth.com)** with **HMAC-SHA256 hash chaining** (tamper-evident when `signingSecret` is set and the chain head is anchored outside the database), **recursive PII & secret redaction**, **RBAC-protected query/verify/export endpoints**, **CSV formula-injection protection**, and **pluggable SIEM sinks**. See [Security model & limitations](#security-model--limitations) for exactly what is and is not guaranteed.
 
+![Terminal demo: three sign-in events form a valid chain; after one row is edited directly in the database, verification reports entry_hash_mismatch at entry 2](assets/demo.svg)
+
+One edited row breaks the chain, and verification names the entry. [See the demo script](assets/demo/tamper.mjs).
+
 Built on Better Auth's adapter API, so it is designed for any SQL adapter (**Drizzle, Prisma, Kysely** on SQLite, PostgreSQL or MySQL). So far the test suite runs only against `memoryAdapter` on Better Auth `1.7.x`. SQL adapters are expected to work but are not yet exercised in CI, and the MongoDB adapter (which uses its own ID scheme) is **not yet tested**.
 
 ---

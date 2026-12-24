@@ -1,0 +1,6 @@
+{
+  "title": "better-auth-audit-trail",
+  "cols": 96,
+  "cwd": "../..",
+  "steps": [{ "cmd": "node assets/demo/tamper.mjs" }]
+}
