@@ -1,6 +1,6 @@
 {
   "name": "better-auth-audit-trail",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Tamper-evident audit trail plugin for Better Auth with SHA-256/HMAC hash chaining, automatic PII & secret redaction, RBAC endpoints, CSV formula-safe export, and pluggable SIEM sinks.",
   "license": "MIT",
   "author": "Trinh Van Duc <contact@kitlocal.dev>",
